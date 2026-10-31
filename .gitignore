@@ -1,0 +1,17 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+.env
+
+# Local and generated files
+.commandcode/
+allure-results/
+tta-report/
+out/
+output.json
+user-session.json
